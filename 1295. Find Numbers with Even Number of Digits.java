@@ -16,3 +16,6 @@ class Solution {
         return countEven;
     }
 }
+
+// T:O(n*logbase10(m)) = O(n)
+// S:O(1)
