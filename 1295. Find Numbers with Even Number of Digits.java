@@ -16,6 +16,7 @@ class Solution {
         return countEven;
     }
 }
+//Math.log10(num) + 1 --> Shortcut to find the digits of a number
 
 // T:O(n*logbase10(m)) = O(n)
 // S:O(1)
